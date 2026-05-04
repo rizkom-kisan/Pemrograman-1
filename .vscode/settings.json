@@ -1,0 +1,17 @@
+{
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "P2_Rizqi/Library/**/*.jar",
+        "P4_Rizqi/Library/**/*.jar",
+        "P7_Rizqi/Library/**/*.jar",
+        "P8_Rizqi/Library/**/*.jar"
+    ],
+    "java.project.sourcePaths": [
+        "P2_Rizqi/SourcePackage/Latihan",
+        "P8_Rizqi/SourcePackage/Latihan2"
+    ],
+    "java.debug.settings.onBuildFailureProceed": true,
+    "java.autobuild.enabled": true,
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000
+}

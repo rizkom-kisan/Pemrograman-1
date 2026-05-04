@@ -1,3 +1,5 @@
+package P2_Rizqi.SourcePackage.Latihan;
+
 import java.util.Scanner;
 
 public class Latihan1 {
@@ -18,5 +20,6 @@ public class Latihan1 {
         System.out.println("=====================");
  
         input.close();
+
     }
 }
